@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viplay - 隐私政策</title>
+    <style>
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+                         'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+            background: #0D0D1A;
+            color: #E0E0E0;
+            min-height: 100vh;
+            line-height: 1.8;
+        }
+
+        /* ── Header ── */
+        .header {
+            background: rgba(13,13,26,0.96);
+            border-bottom: 1px solid rgba(255,140,0,0.25);
+            padding: 18px 24px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(12px);
+        }
+        .logo-box {
+            width: 44px; height: 44px;
+            background: linear-gradient(135deg,#1C1C3A,#2a1a00);
+            border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 22px;
+            box-shadow: 0 0 12px rgba(255,140,0,0.4);
+        }
+        .header-text h1 {
+            font-size: 20px; font-weight: 700;
+            background: linear-gradient(90deg,#FF8C00,#FFB347);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .header-text p { color: #757575; font-size: 12px; margin-top: 1px; }
+
+        /* ── Container ── */
+        .container { max-width: 860px; margin: 0 auto; padding: 40px 20px 80px; }
+
+        .page-hero { text-align: center; margin-bottom: 44px; }
+        .page-hero h2 { font-size: 30px; font-weight: 700; color: #fff; }
+        .page-hero .sub { color: #757575; font-size: 13px; margin-top: 6px; }
+        .badge {
+            display: inline-block; margin-top: 14px;
+            background: rgba(255,140,0,0.12);
+            border: 1px solid rgba(255,140,0,0.35);
+            color: #FF8C00; padding: 5px 18px;
+            border-radius: 20px; font-size: 13px;
+        }
+
+        /* ── Cards ── */
+        .card {
+            background: #1A1A2E;
+            border: 1px solid rgba(255,255,255,0.07);
+            border-radius: 16px;
+            padding: 28px 28px 24px;
+            margin-bottom: 20px;
+            transition: border-color .25s;
+        }
+        .card:hover { border-color: rgba(255,140,0,0.3); }
+
+        .card-title {
+            display: flex; align-items: center; gap: 10px;
+            font-size: 17px; font-weight: 600; color: #FF8C00;
+            margin-bottom: 16px;
+        }
+        .card-title .ico {
+            width: 32px; height: 32px;
+            background: rgba(255,140,0,0.12);
+            border-radius: 8px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 16px; flex-shrink: 0;
+        }
+
+        .card p { color: #BDBDBD; font-size: 15px; margin-bottom: 10px; }
+        .card p:last-child { margin-bottom: 0; }
+
+        .card ul { list-style: none; }
+        .card ul li {
+            color: #BDBDBD; font-size: 15px;
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.04);
+            display: flex; align-items: flex-start; gap: 10px;
+        }
+        .card ul li:last-child { border-bottom: none; }
+        .card ul li::before { content: '▸'; color: #FF8C00; flex-shrink: 0; margin-top: 2px; }
+
+        .note {
+            background: rgba(255,140,0,0.07);
+            border-left: 3px solid #FF8C00;
+            border-radius: 0 8px 8px 0;
+            padding: 14px 18px;
+            margin: 14px 0;
+        }
+        .note p { color: #CFD8DC !important; margin: 0 !important; }
+
+        /* ── Contact card ── */
+        .contact-card {
+            background: linear-gradient(135deg,rgba(255,140,0,0.08),rgba(28,28,58,0.6));
+            border: 1px solid rgba(255,140,0,0.3);
+            border-radius: 16px;
+            padding: 32px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .contact-card h3 { font-size: 19px; color: #fff; margin-bottom: 8px; }
+        .contact-card p  { color: #9E9E9E; margin-bottom: 16px; font-size: 14px; }
+        .email-btn {
+            display: inline-block;
+            background: rgba(255,140,0,0.15);
+            border: 1px solid rgba(255,140,0,0.45);
+            color: #FF8C00; padding: 10px 28px;
+            border-radius: 24px; text-decoration: none;
+            font-size: 15px; transition: background .25s;
+        }
+        .email-btn:hover { background: rgba(255,140,0,0.28); }
+
+        /* ── Footer ── */
+        .footer {
+            text-align: center; color: #424242;
+            font-size: 13px; padding: 24px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+        .footer a { color: #FF8C00; text-decoration: none; }
+
+        @media(max-width:600px){
+            .container{ padding: 24px 14px 60px; }
+            .card{ padding: 18px; }
+            .page-hero h2{ font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <div class="logo-box">▶</div>
+    <div class="header-text">
+        <h1>Viplay</h1>
+        <p>本地视频播放器</p>
+    </div>
+</header>
+
+<div class="container">
+
+    <div class="page-hero">
+        <h2>隐私政策</h2>
+        <p class="sub">Privacy Policy</p>
+        <span class="badge">最后更新：2024年6月30日</span>
+    </div>
+
+    <!-- 概述 -->
+    <div class="card">
+        <div class="card-title"><span class="ico">📋</span>概述</div>
+        <p>欢迎使用 <strong>Viplay</strong>（以下简称"本应用"）。本应用由 <strong>StreamCraft Studio</strong> 开发，是一款专为 Android 设备设计的本地视频播放器。</p>
+        <p>我们非常重视您的隐私。本政策说明了我们如何处理您在使用本应用时产生的信息，请在使用前仔细阅读。</p>
+        <div class="note">
+            <p><strong>核心承诺：</strong>Viplay 是一款完全离线的本地视频播放器。我们不收集、不上传、不存储您的任何个人数据至任何远程服务器。</p>
+        </div>
+    </div>
+
+    <!-- 信息收集 -->
+    <div class="card">
+        <div class="card-title"><span class="ico">🔍</span>我们收集的信息</div>
+        <p>Viplay <strong>不收集任何个人身份信息</strong>，具体包括：</p>
+        <ul>
+            <li>不收集您的姓名、邮箱、电话或其他身份信息</li>
+            <li>不收集设备标识符（IMEI、广告 ID 等）</li>
+            <li>不收集位置信息</li>
+            <li>不收集您的视频文件内容、文件名或播放记录</li>
+            <li>不收集使用习惯或行为分析数据</li>
+            <li>不集成任何第三方分析或广告 SDK</li>
+        </ul>
+    </div>
+
+    <!-- 权限说明 -->
+    <div class="card">
+        <div class="card-title"><span class="ico">🔐</span>应用权限说明</div>
+        <p>为正常运行，本应用需要以下权限：</p>
+        <ul>
+            <li><strong>读取媒体视频（READ_MEDIA_VIDEO）</strong>：读取设备上的视频文件以显示和播放，仅限本地读取，不上传任何内容。</li>
+            <li><strong>读取外部存储（READ_EXTERNAL_STORAGE）</strong>：适用于 Android 12 及以下版本，用途同上。</li>
+            <li><strong>前台服务（FOREGROUND_SERVICE）</strong>：支持后台持续播放并在通知栏显示控制。</li>
+            <li><strong>媒体播放前台服务（FOREGROUND_SERVICE_MEDIA_PLAYBACK）</strong>：Android 14+ 媒体服务类型声明。</li>
+            <li><strong>发送通知（POST_NOTIFICATIONS）</strong>：在通知栏显示播放状态（Android 13+）。</li>
+        </ul>
+        <div class="note">
+            <p>以上所有权限仅用于实现视频播放功能，不用于任何数据收集目的。</p>
+        </div>
+    </div>
+
+    <!-- 数据存储 -->
+    <div class="card">
+        <div class="card-title"><span class="ico">💾</span>数据存储</div>
+        <p>Viplay 不在任何远程服务器上存储数据。应用可能在您的设备本地存储：</p>
+        <ul>
+            <li>应用偏好设置（如播放速度、字幕开关等）</li>
+            <li>最近播放记录（仅存于本地，可随时清除）</li>
+        </ul>
+        <p>如需删除所有本地数据，在设备设置中清除应用数据或卸载应用即可。</p>
+    </div>
+
+    <!-- 第三方服务 -->
+    <div class="card">
+        <div class="card-title"><span class="ico">🔗</span>第三方服务</div>
+        <p>Viplay <strong>不集成任何第三方服务</strong>，包括：</p>
+        <ul>
+            <li>无广告网络，无任何广告</li>
+            <li>无数据分析服务（Firebase、Google Analytics 等）</li>
+            <li>无崩溃报告服务</li>
+            <li>无社交媒体 SDK</li>
+            <li>不发起任何网络请求</li>
+        </ul>
+        <p>视频解码使用 Google 开源的 <strong>ExoPlayer（Media3）</strong>库，该库在本地运行，不传输任何数据。</p>
+    </div>
+
+    <!-- 儿童隐私 -->
+    <div class="card">
+        <div class="card-title"><span class="ico">👶</span>儿童隐私保护</div>
+        <p>本应用适合所有年龄段用户使用。由于我们不收集任何个人信息，本应用对儿童同样安全。</p>
+        <p>我们遵守《儿童在线隐私保护法》（COPPA）及相关法规，不会故意收集 13 岁以下儿童的任何个人信息。</p>
+    </div>
+
+    <!-- 政策变更 -->
+    <div class="card">
+        <div class="card-title"><span class="ico">📝</span>政策变更</div>
+        <p>我们可能不定期更新本隐私政策。重大变更时，我们将通过以下方式通知您：</p>
+        <ul>
+            <li>在本页面更新"最后更新"日期</li>
+            <li>在应用内发布更新通知（如适用）</li>
+        </ul>
+        <p>继续使用本应用即表示您接受更新后的隐私政策。</p>
+    </div>
+
+    <!-- 您的权利 -->
+    <div class="card">
+        <div class="card-title"><span class="ico">⚖️</span>您的权利</div>
+        <p>由于 Viplay 不收集任何个人数据，您无需担心数据访问、更正或删除的问题。您对设备上的所有数据拥有完全控制权。</p>
+        <p>如需删除应用存储在本地的所有数据，只需在设备设置中清除应用数据或卸载应用即可。</p>
+    </div>
+
+    <!-- 联系我们 -->
+    <div class="contact-card">
+        <h3>📬 联系我们</h3>
+        <p>如对本隐私政策有任何疑问，欢迎通过以下方式联系：</p>
+        <a href="mailto:privacy@streamcraft.studio" class="email-btn">privacy@streamcraft.studio</a>
+        <p style="margin-top:16px;font-size:12px;color:#424242;">
+            开发者：StreamCraft Studio &nbsp;|&nbsp; 应用：Viplay &nbsp;|&nbsp; 包名：io.streamcraft.viplay.videoplayer
+        </p>
+    </div>
+
+</div>
+
+<footer class="footer">
+    <p>© 2024 StreamCraft Studio. 保留所有权利。</p>
+    <p style="margin-top:6px;"><a href="#">隐私政策</a></p>
+</footer>
+
+</body>
+</html>
